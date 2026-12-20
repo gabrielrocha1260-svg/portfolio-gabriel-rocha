@@ -209,5 +209,7 @@ window.SITE_I18N = { en: {
  "b.212": "Payment with a four-step indicator, summary and Add Products button",
  "b.213": "Purchase confirmed with ticket, points earned and Wallet and Calendar buttons",
  "b.214": "Add Products: combos, popcorn and drinks",
- "b.215": "Independent concept redesign of the Circuito Cinemas app: navigation, film discovery, ticket purchase and Circuito Club. A portfolio project by Gabriel Rocha, not affiliated with the company."
+ "b.215": "Independent concept redesign of the Circuito Cinemas app: navigation, film discovery, ticket purchase and Circuito Club. A portfolio project by Gabriel Rocha, not affiliated with the company.",
+ "b.216": "See the Circuito Cinemas case study",
+ "b.217": "See the Study case study"
 } };

@@ -311,3 +311,8 @@ p{margin:0}
 .lang button[aria-pressed=true]{background:rgba(255,255,255,.14);color:#fff}
 html.i18n-pending body{visibility:hidden}
 @media (max-width:900px){.lang button{min-height:34px;min-width:38px}}
+
+/* Telas da abertura levam direto ao case. */
+.hero__link{display:block;text-decoration:none;border-radius:32px;cursor:pointer}
+.hero__link:focus-visible{outline-offset:6px}
+.hero__link:hover .shot{box-shadow:0 0 0 1px rgba(255,255,255,.22),0 40px 90px rgba(0,0,0,.7)}
