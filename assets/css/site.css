@@ -302,3 +302,12 @@ p{margin:0}
   .next__a{display:none}
   .foot{margin-top:72px}
 }
+
+/* ---------- Idioma ---------- */
+.hdr__end{display:flex;align-items:center;gap:12px}
+.lang{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.lang button{min-width:40px;min-height:30px;padding:0 10px;border:0;border-radius:999px;background:none;color:var(--muted);font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.02em;cursor:pointer}
+.lang button:hover{color:#fff}
+.lang button[aria-pressed=true]{background:rgba(255,255,255,.14);color:#fff}
+html.i18n-pending body{visibility:hidden}
+@media (max-width:900px){.lang button{min-height:34px;min-width:38px}}
