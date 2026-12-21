@@ -316,3 +316,25 @@ html.i18n-pending body{visibility:hidden}
 .hero__link{display:block;text-decoration:none;border-radius:32px;cursor:pointer}
 .hero__link:focus-visible{outline-offset:6px}
 .hero__link:hover .shot{box-shadow:0 0 0 1px rgba(255,255,255,.22),0 40px 90px rgba(0,0,0,.7)}
+
+/* ---------- Resumo do case e decisão A/B (ciclo 1, 21/12/2026) ---------- */
+.tldr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px auto 0;max-width:1080px;text-align:left;border-radius:20px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);line-height:1.5}
+.tldr>div{padding:20px 24px}
+.tldr>div+div{border-left:1px solid var(--line)}
+.tldr dt{font-size:13px;font-weight:600;color:var(--accent);margin-bottom:6px}
+.tldr dd{margin:0;font-size:15px;color:var(--soft)}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.ab__opt{padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.ab__opt--pick{border-color:rgba(157,176,214,.45);background:rgba(157,176,214,.08)}
+.ab__k{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--faint)}
+.ab__opt--pick .ab__k{color:var(--accent)}
+.ab__t{margin-top:6px;font-size:15px;line-height:1.5;color:#fff}
+.ab__why{margin-top:16px;font-size:16px;color:var(--text);max-width:640px}
+.ab__why b{color:#fff;font-weight:600}
+@media (max-width:900px){
+  .tldr,.ab{grid-template-columns:1fr}
+  .tldr>div+div{border-left:0;border-top:1px solid var(--line)}
+  .tldr>div{padding:14px 16px}
+}
+.ab-wrap{max-width:860px;margin:56px auto 0}
+.ab-wrap .ab__why{max-width:none}
