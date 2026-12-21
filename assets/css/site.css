@@ -338,3 +338,30 @@ html.i18n-pending body{visibility:hidden}
 }
 .ab-wrap{max-width:860px;margin:56px auto 0}
 .ab-wrap .ab__why{max-width:none}
+
+/* ---------- Ciclo 2 (21/12/2026): revisão independente ---------- */
+.case-meta{margin:22px auto 0;font-size:14px;color:var(--muted)}
+.case-hero .tldr{margin-top:28px}
+.about__text--2{margin-top:18px}
+.ab__k{font-size:13px;letter-spacing:.02em;text-transform:none}
+.ab__opt--pick{border-color:rgba(157,176,214,.6)}
+.ab-wrap{max-width:none;margin:56px 0 0}
+.ab-wrap .ab{max-width:860px}
+@media (max-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .ab{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){.ab{grid-template-columns:1fr}}
+@media (max-width:900px){.case-meta{margin-left:0}}
+@media (max-width:1099px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:360px){
+  .hdr__bar{gap:8px}
+  .hdr__nav{gap:12px}
+  .hdr__nav .btn--sm{display:none}
+  .hdr__end{gap:8px}
+  .tabs a{padding:0 10px}
+  .lang button{min-width:34px;padding:0 8px}
+}
+.tldr>div{padding:16px 20px}
+.tldr dd{font-size:14px;line-height:1.5}
+.case-hero .tldr{margin-top:22px}
