@@ -365,3 +365,41 @@ html.i18n-pending body{visibility:hidden}
 .tldr>div{padding:16px 20px}
 .tldr dd{font-size:14px;line-height:1.5}
 .case-hero .tldr{margin-top:22px}
+
+/* ---------- Ciclo 3 (21/12/2026): refino visual, movimento e acessibilidade ---------- */
+/* Sobre: título, texto e formação em três colunas alinhadas pelo topo. */
+.about{align-items:start}
+.about__body{display:grid;gap:18px}
+.about .about__text--2{margin-top:0}
+.about dl{padding-top:8px}
+
+/* Topo dos cases mais compacto: a primeira tela aparece antes no desktop. */
+.case-hero{padding-top:56px}
+.case-hero .lead{margin-top:20px}
+.case-hero .btn{margin-top:26px}
+.case-hero .case-meta{margin-top:18px}
+.st-hero-fig{margin-top:52px}
+.cmp{margin-top:44px;padding-top:40px}
+
+/* Entrada da página: título, texto e telas surgem em sequência, só uma vez. */
+@keyframes enter{from{opacity:0;transform:translateY(16px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@media (prefers-reduced-motion:no-preference){
+  .hero .rel>*,.hero__art,.case-hero .rel>*{animation:enter .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero .rel>:nth-child(2),.case-hero .rel>:nth-child(2){animation-delay:.06s}
+  .hero .rel>:nth-child(3),.case-hero .rel>:nth-child(3){animation-delay:.12s}
+  .hero .rel>:nth-child(4),.case-hero .rel>:nth-child(4){animation-delay:.18s}
+  .case-hero .rel>:nth-child(n+5){animation-delay:.24s}
+  .hero__art{animation-delay:.2s;animation-duration:1s}
+  .tabs a,.lang button,.hdr__nav a{transition:background .2s ease,color .2s ease}
+}
+
+/* Galerias que rolam para o lado no celular: borda esmaecida indica que há mais telas. */
+.is-scroll{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+.is-scroll.at-end{-webkit-mask-image:none;mask-image:none}
+.is-scroll:focus-visible{outline-offset:-2px;border-radius:12px}
+
+/* Até 360 px as duas telas do topo cabem inteiras na largura. */
+@media (max-width:360px){
+  .hero__art{gap:10px}
+  .hero__art .ph{--w:128px!important}
+}
