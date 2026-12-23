@@ -240,8 +240,11 @@ p{margin:0}
   .hero__art{height:auto;display:flex;justify-content:center;gap:16px;padding:20px 0}
   .hero__cc,.hero__st{position:relative;left:auto;top:auto}
   .hero__cc{margin-top:60px}
-  .study-fig,.st-hero-fig{padding-right:0;width:auto;min-height:0}
-  .study-fig .ph,.st-hero-fig .ph,.study-fig .legend,.hero__art .mk{display:none}
+  /* Study: computador e celular juntos, como na versão larga, em escala com a tela. */
+  .study-fig,.st-hero-fig{container-type:inline-size;padding-right:0;width:100%;max-width:820px;min-height:0;aspect-ratio:100/76}
+  .study-fig .shot--desk,.st-hero-fig .shot--desk{width:88cqw;max-width:none}
+  .study-fig .ph,.st-hero-fig .ph{--w:28cqw!important;top:13cqw}
+  .study-fig .mk,.st-hero-fig .mk,.study-fig .legend,.hero__art .mk{display:none}
   .dec{flex-wrap:wrap;justify-content:center}
   .cc-fig{gap:24px}
 }
@@ -291,14 +294,13 @@ p{margin:0}
   .today{grid-template-columns:1fr;gap:0;margin-top:24px}
   .today>div{padding:20px 0;border-top:1px solid var(--line)}
   .desk2{grid-template-columns:1fr;gap:16px;margin-top:28px}
-  .desk2 img:nth-child(2){display:none}
   .flow{flex-direction:column;gap:10px;margin-top:28px}
   .flow__arrow{transform:rotate(90deg)}
   .flow__split{grid-template-columns:1fr 1fr}
   .bars .shot--bar{width:100%}
-  .st-hero-fig{display:flex;justify-content:center;margin-top:40px}
-  .st-hero-fig .shot--desk{display:none}
-  .st-hero-fig .ph{display:block;position:relative;top:auto;right:auto;--wm:240px}
+  .study-fig,.st-hero-fig{margin-top:40px;aspect-ratio:100/92}
+  .study-fig .shot--desk,.st-hero-fig .shot--desk{width:92cqw;border-radius:8px}
+  .study-fig .ph,.st-hero-fig .ph{--w:35cqw!important;top:15cqw}
   .next{padding:28px 24px;border-radius:24px}
   .next__a{display:none}
   .foot{margin-top:72px}
