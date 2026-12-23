@@ -431,3 +431,14 @@ html.i18n-pending body{visibility:hidden}
 @media (max-width:900px){.hero__art{--o:88px;height:384px}.hero__cc,.hero__mu{top:32px}}
 @media (max-width:360px){.hero__art{--o:84px}.hero__art .ph{--w:var(--wm)!important}}
 @media (max-width:900px){.tabs a::after{content:"\00a0→"}}
+
+/* Nome com o cargo no topo e apresentação com foto na abertura. */
+.hdr__name{display:grid;gap:1px;line-height:1.25}
+.hdr__role{font-size:13px;font-weight:400;letter-spacing:0;color:var(--muted)}
+.hello{display:flex;align-items:center;gap:14px;margin:0 0 22px;font:600 clamp(26px,2.6vw,34px)/1.1 "Inter Display",Inter,system-ui,sans-serif;letter-spacing:-.03em;color:#fff}
+.hello__pic{flex:none;width:64px;height:64px;border-radius:20px;object-fit:cover;rotate:-4deg;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 12px 30px rgba(0,0,0,.5);transition:rotate .4s cubic-bezier(.2,.7,.2,1),scale .4s cubic-bezier(.2,.7,.2,1)}
+.hello:hover .hello__pic{rotate:0deg;scale:1.06}
+@media (max-width:900px){.hdr__name{font-size:15px}.hdr__role{font-size:12px}.hello{gap:12px;margin-bottom:18px}.hello__pic{width:56px;height:56px;border-radius:17px}}
+@media (prefers-reduced-motion:reduce){.hello__pic{transition:none}.hello:hover .hello__pic{rotate:-4deg;scale:1}}
+@media (max-width:480px){.hdr__nav{gap:8px}.hdr__nav .btn--sm{padding:0 12px;font-size:13px}.hdr__bar{gap:10px}}
+@media (max-width:385px){.hdr__nav .btn--sm{display:none}}

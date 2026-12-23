@@ -307,5 +307,9 @@ window.SITE_I18N = { en: {
  "b.311": "Self-initiated product, 2026",
  "b.312": "Live MVP, in testing",
  "b.313": "React, Google Maps and Gemini",
- "b.314": "See the Mundi case study"
+ "b.314": "See the Mundi case study",
+ "b.315": "Junior Product Designer",
+ "b.316": "Hi,",
+ "b.317": "I'm Gabriel.",
+ "b.318": "Photo of Gabriel Rocha"
 } };
