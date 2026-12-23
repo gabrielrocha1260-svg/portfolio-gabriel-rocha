@@ -108,8 +108,9 @@ p{margin:0}
 .legend li::before{content:counter(lg);flex:none;width:20px;height:20px;margin-top:1px;border-radius:50%;background:var(--mark);color:#fff;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center}
 .legend li.ring::before{background:rgba(255,255,255,.2)}
 
-/* Telas largas com anotação ao lado só cabem a partir de 1100 px. */
-@media (max-width:1099px){
+/* Telas largas com anotação ao lado só cabem a partir de 1300 px. */
+@media (max-width:1299px){
+  .hero__art .mk{display:none!important}
   .pill{display:none}
   .mk{left:6px;top:calc(var(--y)*100% - 11px);width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff}
   .mk[data-s=r]{right:6px}
@@ -118,7 +119,7 @@ p{margin:0}
   .mk--dot{box-shadow:0 0 0 2px #fff,0 0 0 6px rgba(107,131,255,.3)}
   .legend{display:grid}
 }
-@media (min-width:1100px){.legend{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+@media (min-width:1300px){.legend{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 
 /* ---------- Diagrama ---------- */
 .flow{display:flex;gap:16px;align-items:stretch;margin-top:40px}
@@ -403,3 +404,26 @@ html.i18n-pending body{visibility:hidden}
   .hero__art{gap:10px}
   .hero__art .ph{--w:128px!important}
 }
+
+/* ---------- Mundi (23/12/2026) ---------- */
+:root{--mundi:#07140F;--mundi-eb:#7FD1B4}
+.panel--mundi{background:var(--mundi)}
+.glow--green{background:radial-gradient(closest-side,rgba(16,140,106,.34),transparent)}
+.case-mundi{--accent:var(--mundi-eb)}
+.case-mundi .ab__opt--pick{border-color:rgba(127,209,180,.6);background:rgba(127,209,180,.08)}
+.case-mundi .flow__box--hi{background:rgba(127,209,180,.14);border-color:rgba(127,209,180,.5)}
+.case-mundi .flow__arrow{color:var(--mundi-eb)}
+.mundi-hero{position:relative;margin-top:52px}
+.proj--mundi .proj__desc{color:#BFD6CD}
+.proj--mundi .btn--light{color:var(--mundi)}
+.proj--mundi .specs dt{color:var(--mundi-eb)}
+/* Abertura da home com os três projetos. */
+@media (min-width:1100px){
+  .hero__cc{left:0;top:110px;--w:200px}
+  .hero__mu{position:absolute;left:130px;top:50px;z-index:1}
+  .hero__st{left:270px;top:0;z-index:2}
+}
+@media (max-width:1099px){.hero__mu{position:relative;margin-top:30px}}
+@media (max-width:600px){.hero__cc{display:none}}
+@media (max-width:1439px){.hero__art .mk{display:none}}
+@media (max-width:900px){.tabs a::after{content:"\00a0→"}}
