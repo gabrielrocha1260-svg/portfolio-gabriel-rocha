@@ -311,5 +311,5 @@ window.SITE_I18N = { en: {
  "b.315": "Junior Product Designer",
  "b.316": "Hi,",
  "b.317": "I'm Gabriel.",
- "b.318": "Photo of Gabriel Rocha"
+ "b.318": "Change the photo of Gabriel Rocha"
 } };

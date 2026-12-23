@@ -24,3 +24,10 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+
+/* Fotos da abertura: cada clique manda a foto da frente para trás da pilha. */
+(function(){
+  var b=document.querySelector('.hello__stack'); if(!b) return;
+  var pics=[].slice.call(b.querySelectorAll('.hello__pic'));
+  b.addEventListener('click',function(){pics.forEach(function(p){p.dataset.pos=(+p.dataset.pos+pics.length-1)%pics.length;});});
+})();
